@@ -105,7 +105,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "@plasius/gpu-model-core": "0.7.2",
-    "@plasius/gpu-model-runtime": "0.4.1"
+    "@plasius/gpu-model-core": "0.7.5",
+    "@plasius/gpu-model-runtime": "0.4.4"
   }
 }
