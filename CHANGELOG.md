@@ -9,6 +9,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.8.3] - 2026-12-13
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-13). Refresh published Plasius package baselines after upstream releases.
 
 - **Added**
@@ -662,7 +676,7 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/gpu-model-obj/compare/v0.8.2...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/gpu-model-obj/compare/v0.8.3...HEAD
 [1.0.0]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.0
 [1.0.13]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.13
 [1.0.17]: https://github.com/Plasius-LTD/schema/releases/tag/v1.0.17
@@ -715,3 +729,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [0.8.0]: https://github.com/Plasius-LTD/gpu-model-obj/releases/tag/v0.8.0
 [0.8.1]: https://github.com/Plasius-LTD/gpu-model-obj/releases/tag/v0.8.1
 [0.8.2]: https://github.com/Plasius-LTD/gpu-model-obj/releases/tag/v0.8.2
+[0.8.3]: https://github.com/Plasius-LTD/gpu-model-obj/releases/tag/v0.8.3
